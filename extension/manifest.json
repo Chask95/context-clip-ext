@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Context Clip",
+  "version": "0.1.0",
+  "description": "Clip clean page Markdown, extract key takeaways and tags offline or via a local FastAPI backend, and export structured notes.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Context Clip"
+  }
+}

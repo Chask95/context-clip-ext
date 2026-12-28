@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Context Clip</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Context Clip</h1>
+    <button id="clipBtn" type="button" class="primary">Clip Current Tab</button>
+  </header>
+
+  <section class="controls">
+    <label>
+      Mode
+      <select id="mode">
+        <option value="offline">Offline (Local)</option>
+        <option value="backend">Backend API</option>
+      </select>
+    </label>
+    <label class="grow">
+      API URL
+      <input id="backendUrl" type="url" value="http://localhost:8000" />
+    </label>
+    <button id="pingBtn" type="button">Ping</button>
+  </section>
+
+  <div id="status" class="status">Ready.</div>
+
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Search clips or tags..." />
+    <button id="exportMdBtn" type="button">Export MD</button>
+    <button id="exportJsonBtn" type="button">Export JSON</button>
+  </section>
+
+  <div id="tagBar" class="tags"></div>
+  <main id="clips"></main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

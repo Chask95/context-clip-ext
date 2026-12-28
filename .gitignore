@@ -1,0 +1,53 @@
+# Node / Extension
+extension/node_modules/
+extension/dist/
+coverage/
+
+# Python / Backend
+backend/.venv/
+backend/dist/
+backend/build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS / Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Security & Hygiene Guardrails
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+Thumbs.db
+desktop.ini
+
+# Security & local environment hygiene
+*.local.*
+config.local.*
+settings.local.*
+*.db
+*.sqlite
+*.sqlite3
+*.log
+node_modules/
+.venv/
+venv/
+.gemini/
+.agy/
